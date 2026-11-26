@@ -22,7 +22,7 @@ A two-part 3D-printable enclosure for the **LUMIYA AC light controller** PCB, mo
 | Assembled case | ≈ **72 × 44 × 47 mm** |
 | Top case | ≈ 70 × 42 × 25 mm |
 | Bottom case | ≈ 72 × 44 × 22 mm |
-| PCB inside | ≈ 65 × 38 × 1.6 mm |
+| PCB inside | 63 × 38 mm |
 
 Corner fillets are 3 mm, and the lid registers into the tray on a small step.
 
