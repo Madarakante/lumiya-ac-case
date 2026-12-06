@@ -16,9 +16,9 @@
 
 ## What it is
 
-A closed box for the AC light controller, sized around the board rather than the other way round. The PCB came in as a STEP import, the tall parts — the HLK-PM01 module, the triac, the two pots — were placed on it, and the two shells were drawn to clear them.
+A closed box for the AC light controller, sized around the board rather than the other way round. The PCB came in as a STEP import, the tall parts (the HLK-PM01 module, the triac, the two pots) were placed on it, and the two shells were drawn to clear them.
 
-> // this was my first FreeCAD model. I hadn't worked out the exploded-view feature yet, so the lid is left semi-transparent instead — you can see the board and the parts sitting in it without moving anything.
+> // this was my first FreeCAD model. I hadn't worked out the exploded-view feature yet, so the lid is left semi-transparent instead: you can see the board and the parts sitting in it without moving anything.
 
 ## The two halves
 
@@ -42,7 +42,7 @@ From the top you can see the whole board through the lid: the mains module on th
 
 ## The files
 
-The FreeCAD document is on GitHub — one file, with the enclosure and the board assembly in it. Open it in FreeCAD to inspect or change the walls.
+The FreeCAD document is on GitHub as one file, with the enclosure and the board assembly in it. Open it in FreeCAD to inspect or change the walls.
 
 ## Specifications
 
@@ -70,4 +70,4 @@ The FreeCAD document is on GitHub — one file, with the enclosure and the board
 
 ---
 
-*Source files for this project. The files in this repository are the source of truth — open them in the tool listed above to inspect or edit the design.*
+*Source files for this project. The files in this repository are the source of truth. Open them in the tool listed above to inspect or edit the design.*
